@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-PDFTrackr builds PDF tracking and analytics for people who send documents to win work — sales and business development, consultants, agencies and founders. Its software turns a shared PDF into a link that reports who read it, page by page, providing detailed engagement metrics and optional security controls.
+PDFTrackr builds PDF tracking and analytics for people who send documents to win work — sales and business development, consultants, agencies and founders. Its software turns a shared PDF into a link that reports who read it, page by page, providing detailed engagement metrics and optional security controls. The platform offers free and paid plans, with features like password protection, link expiry, viewer identification, and detailed usage reports, catering to teams and individual professionals seeking insight into document engagement.
 
 **Areas:** Company · PDF · Analytics · Tracking · Sales
 
@@ -72,16 +72,95 @@ PDFTrackr builds PDF tracking and analytics for people who send documents to win
 
 Everything profiled for PDFTrackr is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/pdftrackr-com/](https://apis.io/providers/pdftrackr-com/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [PDFTrackr API](https://apis.io/apis/pdftrackr-com/pdftrackr-api/) — API for PDFTrackr
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Pdftrackr Com Webhooks](https://apis.io/asyncapis/pdftrackr-com/pdftrackr-com-webhooks/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Pdftrackr Com Context](https://apis.io/jsonld/pdftrackr-com/pdftrackr-com-context/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [PDFTrackr Authentication](https://apis.io/security/pdftrackr-com/pdftrackr-com-authentication/)
+- [PDFTrackr Domain Security](https://apis.io/security/pdftrackr-com/pdftrackr-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [PDFTrackr Plans Pricing](https://apis.io/plans/pdftrackr-com/pdftrackr-com-plans-pricing/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://pdftrackr.com)
 - [Documentation](https://pdftrackr.com/help/api)
+- [API reference](https://pdftrackr.com/help/api)
+- [Pricing](https://pdftrackr.com/#pricing)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/pdftrackr-com/](https://apis.io/providers/pdftrackr-com/).
+**Kin Score 36.7** — thin · rubric 0.30.0 · scored 2026-12-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 45.5 |
+| Contract governance | 30.0 |
+| Operational transparency | 7.1 |
+| Developer ergonomics | 28.6 |
+| Access clarity | 42.1 |
+
+**Agent readiness 22.0** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/pdftrackr-com/](https://apis.io/providers/pdftrackr-com/).
 
 ## How this profile is made
 
